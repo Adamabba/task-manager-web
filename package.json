@@ -1,0 +1,21 @@
+{
+  "name": "task-manager",
+  "version": "2.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adamabba/task-manager-web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Adamabba/task-manager-web/issues"
+  },
+  "homepage": "https://github.com/Adamabba/task-manager-web#readme"
+}
