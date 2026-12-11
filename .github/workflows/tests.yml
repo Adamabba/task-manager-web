@@ -1,4 +1,4 @@
-name: Tests
+name: Tests et Build
 
 on:
   push:
@@ -21,3 +21,13 @@ jobs:
 
       - name: Lancer les tests
         run: npm test
+
+      - name: Construire l'application
+        run: npm run build
+
+      - name: Publier l'artefact
+        uses: actions/upload-artifact@v7
+        with:
+          name: task-manager-dist
+          path: dist/
+          if-no-files-found: error
